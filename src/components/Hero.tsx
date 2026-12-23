@@ -57,7 +57,7 @@ export function Hero({ repos, status, onRefresh, onSelectRepo }: HeroProps) {
               <span className="text-[#B4FF39]">//</span> {PROFILE.roleEyebrow}
             </p>
 
-            <h1 className="font-display text-6xl font-bold leading-[0.95] tracking-tight text-[#F5F5F5] sm:text-7xl lg:text-8xl">
+            <h1 className="font-display text-5xl font-bold leading-[0.98] tracking-tight text-[#F5F5F5] sm:text-6xl lg:text-7xl">
               {PROFILE.name}
               <span className="text-[#B4FF39]">.</span>
             </h1>
@@ -118,6 +118,16 @@ export function Hero({ repos, status, onRefresh, onSelectRepo }: HeroProps) {
                   className="inline-flex items-center gap-1 transition-colors hover:text-[#B4FF39]"
                 >
                   <span className="text-[#B4FF39]">/</span> {PROFILE.email}
+                </a>
+              )}
+              {PROFILE.resumeUrl && (
+                <a
+                  href={PROFILE.resumeUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1 transition-colors hover:text-[#B4FF39]"
+                >
+                  <span className="text-[#B4FF39]">/</span> Resume (PDF)
                 </a>
               )}
               <a

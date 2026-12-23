@@ -1,23 +1,23 @@
 import { ProfileConfig } from '../types/portfolio';
 
 export const PROFILE: ProfileConfig = {
-  name: 'Vedant',
+  name: 'Vedant Saware',
   handle: 'vedu-lab',
-  roleEyebrow: "Hey, I'm a Software & AI Builder",
+  roleEyebrow: "Hey, I'm a B.Tech CSE (AI/ML) Student & Builder",
   availabilityLabel: 'Open to collaborations',
   shortBio:
-    'Computer Science & Engineering builder crafting safe AI coding agents, native macOS utilities, and auditable full-stack developer tools.',
+    'B.Tech CSE (AI/ML) undergraduate at S-VYASA, Bangalore (Expected 2030) building AI tooling, developer-productivity systems, and macOS software.',
   aboutParagraph:
-    'I thrive on solving concrete engineering problems and shipping clean, resilient software—from model-agnostic terminal agents with OS sandboxing to native Apple Silicon utilities and hackathon auditing platforms. Every repository below stays synced directly with GitHub.',
+    'I study Computer Science & Engineering (AI/ML) at S-VYASA, Deemed to be University, Bangalore. I build across the stack—from backend logic and CLI tools to polished, production-style UI—focused on AI agent tooling, native Apple Silicon software, and auditable developer workflows. Every repository below stays synced directly with GitHub.',
   avatarUrl: 'https://avatars.githubusercontent.com/u/319009697?v=4',
   githubUrl: 'https://github.com/vedu-lab',
 
   // Optional: fill these in anytime to light up extra links & buttons in the UI
-  email: '',
+  email: 'vedusaware@gmail.com',
   linkedinUrl: '',
   twitterUrl: '',
-  resumeUrl: '',
-  location: 'Computer Science & Engineering',
+  resumeUrl: '/Vedant_Saware_Resume.pdf',
+  location: 'Bangalore, India',
 
   skills: [
     {

@@ -39,6 +39,17 @@ export function ContactFooter() {
               <ArrowUpRight className="h-4 w-4" />
             </a>
 
+            {PROFILE.resumeUrl && (
+              <a
+                href={PROFILE.resumeUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#161616] px-5 py-3 text-sm font-medium text-[#F5F5F5] transition-colors hover:border-[#B4FF39]/40 hover:text-[#B4FF39]"
+              >
+                Download Resume
+                <ArrowUpRight className="h-4 w-4" />
+              </a>
+            )}
             {PROFILE.email && (
               <button
                 type="button"
